@@ -51,8 +51,11 @@
     },
     {
       "check": "LaTeX zero severe Overfull hbox (>10pt)",
-      "pass": true,
-      "hits": []
+      "pass": false,
+      "hits": [
+        "Overfull \\hbox (19.47098pt too wide) in paragraph at lines 407--408",
+        "Overfull \\hbox (37.0111pt too wide) in paragraph at lines 407--408"
+      ]
     },
     {
       "check": "LaTeX zero Undefined refs/citations",
@@ -101,7 +104,7 @@
           "Zero secrets/tokens detected": true
         },
         "secret_hits": [],
-        "total_bytes": 3911127
+        "total_bytes": 3891106
       }
     }
   }
