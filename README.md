@@ -39,7 +39,7 @@ We prove that the exact metric dimension of the four-dimensional senary Hamming 
 ```bash
 cd lean
 lake exe cache get
-lake build OMAStatements
+lake build OMAStatements.S_mo_514640
 lake env lean mo-514640.lean
 ```
 
