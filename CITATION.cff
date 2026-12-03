@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this formally verified proof or preprint, please cite it as below."
+type: article
+title: "A Formally Verified Proof that the Metric Dimension of the Hamming Graph H(4,6) is 10"
+authors:
+  - alias: "h1neolzr7f"
+    name-particle: ""
+    family-names: "h1neolzr7f"
+date-released: "2026-12-03"
+version: "1.0.0"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/h1neolzr7f/hamming-h46-metric-dimension"
+keywords:
+  - metric dimension
+  - Hamming graph
+  - Lean 4
+  - formal verification
