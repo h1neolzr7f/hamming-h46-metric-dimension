@@ -30,7 +30,7 @@ jobs:
         working-directory: lean
         run: |
           lake exe cache get
-          lake build OMAStatements
+          lake build OMAStatements.S_mo_514640
 
       - name: Kernel-check proof, exact statement match, and axiom whitelist
         shell: bash
