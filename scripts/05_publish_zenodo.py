@@ -23,10 +23,11 @@ def build_zenodo_metadata(github_user="h1neolzr7f", repo_name="hamming-h46-metri
         "publication_type": "preprint",
         "publication_date": "2026-12-03",
         "creators": [
-            {
-                "name": github_user,
-                "affiliation": "Independent Researcher",
-            }
+            {"name": "litangking", "affiliation": "理塘学术俱乐部", "orcid": "0009-0004-8721-354X"},
+            {"name": "yv bian", "affiliation": "理塘学术俱乐部", "orcid": "0009-0002-6149-1264"},
+            {"name": "hanhai bei", "affiliation": "理塘学术俱乐部", "orcid": "0009-0002-3372-995X"},
+            {"name": "freeman", "affiliation": "理塘学术俱乐部", "orcid": "0009-0004-0913-7297"},
+            {"name": "12gg", "affiliation": "理塘学术俱乐部", "orcid": "0009-0001-2046-7703"},
         ],
         "description": (
             "<p>We prove that the exact metric dimension of the four-dimensional senary Hamming graph "
